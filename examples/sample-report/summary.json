@@ -1,0 +1,43 @@
+{
+  "tool": "schema-fact-checker",
+  "version": "1.0.0",
+  "input": "examples/site",
+  "base": "https://www.example.com",
+  "today": "2026-12-01",
+  "sample_data": true,
+  "pages": 15,
+  "pages_with_schema": 14,
+  "pages_with_errors": 9,
+  "pages_with_warnings": 3,
+  "pages_without_errors": 6,
+  "score": 40.0,
+  "issues": {
+    "error": 14,
+    "warning": 4,
+    "info": 2
+  },
+  "site_issues": 1,
+  "by_check": {
+    "author_not_visible": 1,
+    "availability_mismatch": 1,
+    "breadcrumb_offsite": 1,
+    "date_in_future": 1,
+    "date_order": 1,
+    "faq_answer_differs": 1,
+    "faq_answer_not_visible": 1,
+    "faq_question_not_visible": 1,
+    "headline_mismatch": 1,
+    "json_invalid": 1,
+    "missing_recommended": 1,
+    "missing_required": 1,
+    "no_structured_data": 1,
+    "org_inconsistent": 1,
+    "priceValidUntil_past": 1,
+    "price_mismatch": 1,
+    "rating_mismatch": 1,
+    "relative_url": 1,
+    "review_count_mismatch": 1,
+    "value_only_in_hidden_content": 1
+  },
+  "skipped": []
+}

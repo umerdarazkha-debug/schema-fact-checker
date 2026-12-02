@@ -1,0 +1,16 @@
+url,types,blocks,errors,warnings,status
+https://www.example.com/,Organization;WebSite,1,0,0,ok
+https://www.example.com/about/,Organization,1,0,0,ok
+https://www.example.com/blog/gear-ratio-basics/,,1,1,0,error
+https://www.example.com/blog/how-to-true-a-wheel/,BlogPosting,1,0,0,ok
+https://www.example.com/blog/spring-ride-prep/,BlogPosting,1,2,0,error
+https://www.example.com/blog/winter-chain-care/,BlogPosting,1,2,1,error
+https://www.example.com/contact/,BicycleStore,1,0,0,ok
+https://www.example.com/faq/,FAQPage,1,2,1,error
+https://www.example.com/products/aero-saddle/,BreadcrumbList;Product,2,1,0,error
+https://www.example.com/products/carbon-bottle-cage/,BreadcrumbList;Product,2,0,0,ok
+https://www.example.com/products/hub-dynamo-light/,BreadcrumbList;Product,2,1,0,error
+https://www.example.com/products/road-tyre-28c/,BreadcrumbList;Product,2,2,0,error
+https://www.example.com/products/steel-chain-tool/,BreadcrumbList;Product,2,2,0,error
+https://www.example.com/products/trail-pedals/,BreadcrumbList;Product,2,1,1,error
+https://www.example.com/shipping/,,0,0,0,no_schema
